@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Generate BarCode</title>
+    <script src="JsBarcode.all.min.js"></script>
+  </head>
+  <body>
+    <h1>Generate Bar code</h1>
+    <p>
+      Enter Barcode Value:
+      <input id="txt-input" type="text" />
+      <button id="btn_generate" style="padding: 5px 10px">Submit</button>
+    </p>
+
+    <svg id="barcode"></svg>
+    <script>
+        document.getElementById("btn_generate").addEventListener('click', function(){
+            var val = document.getElementById("txt-input").value;
+            JsBarcode("#barcode", val);
+        })
+    </script>
+  </body>
+</html>

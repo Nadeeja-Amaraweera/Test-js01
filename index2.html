@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experience Card</title>
+    <style>
+        body {
+            background-color: #121212; /* Dark background */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .timeline-container {
+            display: flex;
+            align-items: flex-start;
+            max-width: 600px;
+            padding: 20px;
+        }
+
+        /* The vertical line */
+        .timeline-line {
+            width: 4px;
+            background-color: #a35a1e; /* Muted orange/bronze */
+            align-self: stretch;
+            position: relative;
+            margin-right: 30px;
+            border-radius: 2px;
+        }
+
+        /* The dot on the timeline */
+        .timeline-line::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 15px;
+            height: 15px;
+            background-color: #a35a1e;
+            border-radius: 50%;
+        }
+
+        /* The Card */
+        .content-card {
+            border: 2px solid #a35a1e;
+            border-radius: 25px;
+            padding: 25px;
+            background-color: transparent;
+            color: #d1d1d1;
+            line-height: 1.6;
+        }
+
+        /* Header section with orange square and date */
+        .card-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .orange-square {
+            width: 24px;
+            height: 18px;
+            background-color: #d36e1d; /* Brighter orange */
+            border-radius: 6px;
+            margin-right: 15px;
+        }
+
+        .date-text {
+            color: #d36e1d;
+            font-size: 2rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .card-body {
+            font-size: 1.05rem;
+            text-align: justify;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="timeline-container">
+        <div class="timeline-line"></div>
+
+        <div class="content-card">
+            <div class="card-header">
+                <div class="orange-square"></div>
+                <span class="date-text">2025-now</span>
+            </div>
+            <div class="card-body">
+                I am a motivated Software Development graduate who successfully completed 
+                NVQ Level 4 in Software Development in 2024. I have a strong foundation 
+                in programming, problem-solving, and application development. I enjoy 
+                learning new technologies and building practical solutions that improve 
+                user experience. I am passionate about growing as a software developer 
+                and contributing to real-world projects.
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

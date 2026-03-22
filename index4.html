@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Works - Portfolio</title>
+    <style>
+        :root {
+    --bg-color: #f8f4ff;
+    --primary-purple: #d8b4fe;
+    --text-dark: #222;
+    --text-light: #666;
+    --white: #ffffff;
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+.header { text-align: center; margin-bottom: 30px; }
+.header h1 { font-size: 2.5rem; margin-bottom: 5px; }
+.header p { color: var(--text-light); }
+
+/* Filter Bar */
+.filter-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+.filter-bar {
+    background: var(--white);
+    padding: 10px;
+    border-radius: 50px;
+    display: flex;
+    gap: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border: 1px solid #ddd;
+}
+
+.filter-btn {
+    border: none;
+    background: none;
+    padding: 12px 30px;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: 0.3s;
+}
+
+.filter-btn.active {
+    background-color: #e9d5ff;
+    border: 1.5px solid #a855f7;
+    color: #6b21a8;
+}
+
+/* Project Cards */
+.project-card {
+    background: var(--white);
+    border-radius: 40px;
+    padding: 30px;
+    display: flex;
+    gap: 40px;
+    margin-bottom: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.project-image {
+    flex: 1;
+    background: #f0f0ff;
+    border-radius: 30px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.project-image img { width: 100%; border-radius: 10px; }
+
+.project-content { flex: 1.5; }
+.project-content h2 { font-size: 1.8rem; margin-top: 0; }
+.project-content p { color: var(--text-light); line-height: 1.6; }
+
+.tags { display: flex; gap: 10px; margin-top: 20px; }
+.tags span {
+    border: 1px solid #e0e0e0;
+    padding: 6px 18px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+/* Assignments Grid */
+.assignments-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+.assignment-card {
+    text-align: center;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+.assign-icon {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    margin-bottom: 8px;
+    font-size: 1.5rem;
+    border: 1px solid #eee;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .project-card { flex-direction: column; }
+    .assignments-grid { grid-template-columns: repeat(3, 1fr); }
+}
+    </style>
+</head>
+<body>
+
+<section class="works-section">
+    <div class="header">
+        <h1>My Works</h1>
+        <p>Real-world projects built using modern technologies and design principles.</p>
+    </div>
+
+    <div class="filter-container">
+        <div class="filter-bar">
+            <button class="filter-btn active" data-filter="all">
+                <span class="icon">☑</span> All
+            </button>
+            <button class="filter-btn" data-filter="project">
+                <span class="icon">⚙</span> Projects
+            </button>
+            <button class="filter-btn" data-filter="assignment">
+                <span class="icon">📋</span> Assignments
+            </button>
+        </div>
+    </div>
+
+    <div class="works-container">
+        
+        <div class="work-item project">
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="connect4.png" alt="Connect 4">
+                </div>
+                <div class="project-content">
+                    <h2>Connect 4 Game</h2>
+                    <p>A digital version of the popular Connect 4 game. Features a user-friendly interface where two players can compete to align four of their colored discs in a row.</p>
+                    <div class="tags">
+                        <span>JAVA</span><span>CSS</span><span>MYSQL</span><span>JAVAFX</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="work-item project">
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="hotel.jpg" alt="Hotel System">
+                </div>
+                <div class="project-content">
+                    <h2>Hotel Management System</h2>
+                    <p>A robust standalone desktop application designed to streamline daily hotel operations. This system manages everything from guest check-ins to billing.</p>
+                    <div class="tags">
+                        <span>JAVA</span><span>CSS</span><span>MYSQL</span><span>JAVAFX</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="assignments-grid work-item assignment">
+            <div class="assignment-card">
+                <div class="assign-icon">✅</div>
+                <span>Assignment_01</span>
+            </div>
+            <div class="assignment-card">
+                <div class="assign-icon">✅</div>
+                <span>Assignment_02</span>
+            </div>
+            <div class="assignment-card">
+                <div class="assign-icon">✅</div>
+                <span>Assignment_03</span>
+            </div>
+            <div class="assignment-card">
+                <div class="assign-icon">✅</div>
+                <span>Assignment_04</span>
+            </div>
+            <div class="assignment-card">
+                <div class="assign-icon">✅</div>
+                <span>Assignment_05</span>
+            </div>
+            <div class="assignment-card">
+                <div class="assign-icon">✅</div>
+                <span>Assignment_06</span>
+            </div>
+            <div class="assignment-card">
+                <div class="assign-icon">✅</div>
+                <span>Assignment_07</span>
+            </div>
+            <div class="assignment-card">
+                <div class="assign-icon">✅</div>
+                <span>Assignment_08</span>
+            </div>
+            <div class="assignment-card">
+                <div class="assign-icon">✅</div>
+                <span>Assignment_09</span>
+            </div>
+            <div class="assignment-card">
+                <div class="assign-icon">✅</div>
+                <span>Assignment_10</span>
+            </div>
+            <div class="assignment-card">
+                <div class="assign-icon">✅</div>
+                <span>Assignment_11</span>
+            </div>
+            <div class="assignment-card">
+                <div class="assign-icon">✅</div>
+                <span>Assignment_12</span>
+            </div>
+            </div>
+
+    </div>
+</section>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+    const buttons = document.querySelectorAll('.filter-btn');
+    const items = document.querySelectorAll('.work-item');
+
+    buttons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            // Toggle Active Class
+            buttons.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            const filter = btn.getAttribute('data-filter');
+
+            items.forEach(item => {
+                // Check if item should be shown
+                if (filter === 'all' || item.classList.contains(filter)) {
+                    item.style.display = item.classList.contains('assignment') ? 'grid' : 'flex';
+                    setTimeout(() => { item.style.opacity = '1'; }, 10);
+                } else {
+                    item.style.display = 'none';
+                    item.style.opacity = '0';
+                }
+            });
+        });
+    });
+});
+</script>
+</body>
+</html>
